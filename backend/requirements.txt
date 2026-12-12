@@ -3,4 +3,4 @@ pydantic
 python-multipart
 sqlalchemy
 uvicorn
-psycopg2-binary
+psycopg[binary]
